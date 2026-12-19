@@ -4,12 +4,13 @@
 
 ### Enterprise Architect · AI and Data Solution Architecture
 
-**Turning business goals into secure, scalable data platforms and practical architecture.**
+**Turning business goals into secure, scalable data platforms and practical applications.**
 
-[![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/products/data-factory/)
 [![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)](https://www.snowflake.com/)
-[![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)](https://learn.microsoft.com/sql/integration-services/)
-[![Data Architecture](https://img.shields.io/badge/Data_Architecture-34495E?style=flat-square)](#what-i-do)
+[![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)](https://www.databricks.com/)
+[![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-742774?style=flat-square&logo=microsoftfabric&logoColor=white)](https://www.microsoft.com/microsoft-fabric)
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
 [LinkedIn](https://www.linkedin.com/in/dasatanu10) · [Portfolio](https://www.atanuconsulting.in) · [Email](mailto:dasatanu10@gmail.com)
 
@@ -24,18 +25,20 @@ I’m an enterprise and data solution architect with **12+ years of experience**
 | Focus | Areas |
 | --- | --- |
 | **Architecture** | Enterprise and solution architecture, target-state design, integration patterns |
-| **Data platforms** | Azure Data Factory, Snowflake, SSIS, analytics platforms and pipelines |
+| **Data platforms** | Snowflake, Databricks, Microsoft Fabric, Azure Data Factory, and SSIS |
 | **Data foundations** | Data modeling, data quality, and analytics enablement |
+| **Application design** | Application design and development with React and Node.js |
 | **Delivery** | Translating stakeholder needs into actionable implementation plans |
 
 ## Featured work
 
+- **[Synthloom](https://github.com/atadas10/Synthloom)** — Application project showcasing React and Node.js design and development.
 - **[Data Modeling Hub](https://github.com/atadas10/Data-Modeling-Hub)** — Concepts, patterns, and examples for data modeling.
 - **[Snowflake Role-Based Access](https://github.com/atadas10/snowflake-role-based-access)** — Resources and practices for scalable access control in Snowflake.
 
 ## Let’s connect
 
-If you’re working on data platforms, architecture, or analytics enablement, [connect with me on LinkedIn](https://www.linkedin.com/in/dasatanu10) or [get in touch by email](mailto:dasatanu10@gmail.com).
+If you’re working on data platforms, architecture, or application design, [connect with me on LinkedIn](https://www.linkedin.com/in/dasatanu10) or [get in touch by email](mailto:dasatanu10@gmail.com).
 
 [Portfolio · atanuconsulting.in](https://www.atanuconsulting.in)
 
