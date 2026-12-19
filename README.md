@@ -2,7 +2,7 @@
 
 # Atanu Das
 
-### Enterprise Architect · Data & Solution Architecture
+### Enterprise Architect · AI and Data Solution Architecture
 
 **Turning business goals into secure, scalable data platforms and practical architecture.**
 
